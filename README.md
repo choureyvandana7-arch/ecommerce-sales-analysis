@@ -92,7 +92,7 @@ Used to create interactive dashboards and reports.
 6. **Interpretation:** Understand the results and identify business trends.
 7. **Decision-Making:** Suggest improvements based on the analysis.
 
-## **8. Sample E-Commerce Sales Dataset**
+## **8. Sample E-Commerce Sales Dataset
 
 | Order ID | Product    | Category    | Quantity | Sales   |
 | -------- | ---------- | ----------- | -------- | ------- |
@@ -102,7 +102,7 @@ Used to create interactive dashboards and reports.
 | 104      | Shirt      | Fashion     | 4        | ₹4,000  |
 | 105      | Headphones | Electronics | 2        | ₹3,000  |
 
-## **9. Benefits of E-Commerce Sales Analysis**
+## **9. Benefits of E-Commerce Sales Analysis
 
 - Increases business efficiency.
 - Improves customer experience.
@@ -112,11 +112,11 @@ Used to create interactive dashboards and reports.
 - Improves marketing performance.
 - Helps businesses understand market trends.
 
-## **10. Conclusion**
+## **10. Conclusion
 
 E-Commerce Sales Analysis is an important application of data analytics in the modern business world. It helps businesses understand their sales performance, customer behaviour, product demand, and profitability. By using tools such as Python, SQL, Excel, and Power BI, businesses can convert raw sales data into meaningful insights and make better business decisions.
 
-## **Practical project: E-Commerce Sales Analysis Dashboard**
+## **Practical project: E-Commerce Sales Analysis Dashboard
 
 [Mohd Faij | Data Analyst](https://images.openai.com/static-rsc-4/4bnXyw3pnds8MIyZJKnmt261gt1190UHc2VjTFswS1rQRNhgP11g2LTx3A6SsDUCqqxNrGYuFW6LWen38XS5q_3bOMnGjsFBAB-OzgF3xqKYSoDSsFnXYq2ZESwl6rmQYdr_uh1xdtSSP0EjKd2IhHR2b1gUt04Uz6SEpq8tlV4?purpose=inline)
 
