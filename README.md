@@ -1,4 +1,4 @@
-# **E-Commerce Sales Analysis – Complete Theory**
+# **E-Commerce Sales Analysis –--
 
 ## **1. Introduction**
 
